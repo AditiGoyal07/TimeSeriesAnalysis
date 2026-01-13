@@ -1,1 +1,3 @@
-# TimeSeriesAnalysis
+# Solar Energy Prediction and Anomaly Identification
+
+The aim of this project is to predict solar energy production and identify anomalies through time series analysis. The primary research question centers on how precisely future solar irradiance, particularly Global Horizontal Irradiance (GHI), can be forecasted utilizing past data and how unusual trends, resulting from environmental elements such as cloud obscurity or technical issues like sensor malfunctions, can be recognized through anomaly detection methods. The approach integrates statistical time series prediction with machine learning-driven anomaly identification to enhance the dependability of solar energy systems and uphold data accuracy.
